@@ -1,6 +1,6 @@
 # Naskah: Botol Minum
 
-Status: diperiksa
+Status: disetujui
 
 | No | Foto | Narasi | Teks layar |
 |---|---|---|---|
